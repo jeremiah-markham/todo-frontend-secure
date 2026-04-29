@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" type="text/css" href="style.css" />
+        <script src="user-login.js"></script>
+        <title>Todo App - Login</title>
+        <ul class="navbar center">
+            <li class="title"><h1>Login</h1></li>
+        </ul>
+    </head>
+    <body>
+        <div class="content center">
+            <p>Enter fields and click Login</p>
+            <p id="error-message"></p>
+            <form>
+                <label for="username-field">Username:</label>
+                <input id="username-field" type="text">
+
+                <label for="password-field">Password:</label>
+                <input id="password-field" type="text">
+            </form>
+            <button onclick="login()">Login</button>
+            <a href="user-add.html">Click to add new user</a>
+        </div>
+    </body>
+</html>
